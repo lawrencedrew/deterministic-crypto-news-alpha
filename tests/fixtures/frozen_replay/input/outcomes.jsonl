@@ -1,0 +1,2 @@
+{"asset_symbol":"BTC","decision_time":"2026-01-01T00:00:00+00:00","directional_label":"up","horizon":"5m","outcome_id":"o1","outcome_window_end":"2026-01-01T00:10:00+00:00","outcome_window_start":"2026-01-01T00:05:00+00:00","provenance":{"source":"frozen"},"realized_return":0.02}
+{"asset_symbol":"ETH","decision_time":"2026-01-01T00:10:00+00:00","directional_label":"down","horizon":"5m","outcome_id":"o2","outcome_window_end":"2026-01-01T00:20:00+00:00","outcome_window_start":"2026-01-01T00:15:00+00:00","provenance":{"source":"frozen"},"realized_return":-0.01}
